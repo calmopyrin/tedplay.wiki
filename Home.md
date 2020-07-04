@@ -11,3 +11,6 @@ Download music for the player from the following locations:
 [High Voltage TED music collection by Luca](http://plus4world.powweb.com/features/High_Voltage_TED_Collection)
 
 [Hight Voltage SID Collection](http://www.hvsc.de)
+
+See the player in action:
+![WinTedPlay in action on Windows 10](gaia.atilia.eu/pics/WinTedPlay.png)
