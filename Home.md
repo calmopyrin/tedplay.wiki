@@ -13,4 +13,4 @@ Download music for the player from the following locations:
 [Hight Voltage SID Collection](http://www.hvsc.de)
 
 See the player in action:
-![WinTedPlay in action on Windows 10](gaia.atilia.eu/pics/WinTedPlay.png)
+![WinTedPlay in action on Windows 10](http://gaia.atilia.eu/pics/WinTedPlay.png)
