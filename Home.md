@@ -7,5 +7,7 @@ It aims to become the de facto standard player of choice for the Commodore 264 m
 Tedplay is also capable of playing popular, native PSID format files.
 
 Download music for the player from the following locations:
+
 [High Voltage TED music collection by Luca](http://plus4world.powweb.com/features/High_Voltage_TED_Collection)
+
 [Hight Voltage SID Collection](http://www.hvsc.de)
