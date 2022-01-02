@@ -4,7 +4,7 @@ tedplay/WinTedPlay is a Commodore music player for Windows/Unix written in C++ u
 
 It aims to become the de facto standard player of choice for the Commodore 264 music collection as well as a set of tools that makes it easier to convert native music to any of the dedicated music file formats.
 
-Tedplay is also capable of playing popular, native PSID format files.
+Its native file format is the TMF (TED Music Format) but Tedplay is also capable of playing popular, native PSID format files.
 
 # Media
 
